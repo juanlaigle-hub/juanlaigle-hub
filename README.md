@@ -7,7 +7,7 @@ nuclear safety analysis, process simulation and optimization, and machine learni
   - Currently building the coupling chain **CASMO → NESTLE / RELAP5-3D**: lattice cross sections feeding 3D core neutronics coupled with system thermal-hydraulics
 - **Process modeling and optimization:** large-scale dynamic NLP in Pyomo/IPOPT, DAE, homotopy initialization
 - **Data science and ML:** physics-informed features, gray-box models, soft sensors, honest validation
-- **Products in production:** [DeltaPorPi](https://www.deltaporpi.com) (AI-tutored learning platform) and a payroll SaaS for accounting firms
+- **Products in production:** [DeltaPorPi](https://www.deltaporpi.com) (AI-tutored learning platform)
 - **Software:** Python, TypeScript, SQL, CI/CD, production SaaS
 
 #### Featured
@@ -19,7 +19,7 @@ nuclear safety analysis, process simulation and optimization, and machine learni
 | [Delivery routing in Neuquén](https://github.com/juanlaigle-hub/vrp-neuquen) | VRP with time windows in OR-Tools: −22 % km and no late deliveries vs. a manual plan, plus live re-routing after a truck breakdown · [live](https://juanlaigle-hub.github.io/vrp-neuquen/) |
 | [Simulations3D](https://github.com/juanlaigle-hub/Simulations3D) | Five real-time process and control simulators in the browser · [live CSTR demo](https://juanlaigle-hub.github.io/Simulations3D/hmi/assets/cstr_3d.html) · [request a demo of the others](mailto:juanlaigle@gmail.com?subject=Demo%3A%20Simulations3D) |
 | [Cryogenic separation in Pyomo](https://github.com/juanlaigle-hub/cryogenic-separation-pyomo) | Plant-wide dynamic optimization, ~55,000 variables |
-| [Payroll engine](https://github.com/juanlaigle-hub/motor-liquidacion) | A formula language built from scratch, exact decimal math, CI |
+| [Payroll engine](https://github.com/juanlaigle-hub/motor-liquidacion) | Engine of a payroll SaaS for accounting firms: a formula language built from scratch, exact decimal math, CI |
 | [E. coli metabolic map](https://github.com/juanlaigle-hub/metabolic-network-visualization) | pFBA on a genome-scale model · [live](https://juanlaigle-hub.github.io/metabolic-network-visualization/red_metabolica.html) |
 
 #### Industry projects
